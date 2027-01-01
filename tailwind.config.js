@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: ['class', '[data-theme="dark"]'],
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -17,7 +18,7 @@ export default {
           700: '#242424',
           600: '#3A3A3A',
           500: '#525252',
-          400: '#7A7A7A',
+          400: '#5F5F5F',
           300: '#A3A3A3',
         },
         electric: {
@@ -35,20 +36,21 @@ export default {
           200: '#B8E6C9',
           300: '#8FD4A8',
           400: '#5DBF84',
-          500: '#3AA866',
+          500: '#1F7A45',
+          700: '#14532D',
         },
         coral: {
           100: '#FFE8E5',
           200: '#FFC9C2',
           300: '#FFA89E',
           400: '#FF8B7A',
-          500: '#FF6B5C',
+          500: '#C93A2A',
           600: '#E54E3F',
         },
       },
       fontFamily: {
-        display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['"system-ui"', 'system-ui', 'sans-serif'],
+        sans: ['system-ui', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         '8xl': ['6.5rem', { lineHeight: '0.95', letterSpacing: '-0.04em' }],

@@ -11,7 +11,7 @@ import { Footer } from '@/components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-cream-50">
+    <div className="min-h-screen bg-cream-50 text-ink-900">
       <Navbar />
       <main>
         <Hero />
