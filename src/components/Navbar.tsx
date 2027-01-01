@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, Phone } from 'lucide-react';
 import { Logo } from './Logo';
+import { ThemeToggle } from './ThemeToggle';
 
 const navLinks = [
   { label: 'Services', href: '#services' },
@@ -24,8 +25,8 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-ink-900/10 bg-cream-50/90 backdrop-blur-md'
-          : 'border-b border-transparent bg-transparent'
+          ? 'border-b border-ink-900/10 bg-cream-50/95 backdrop-blur-md'
+          : 'border-b border-ink-900/10 bg-cream-50/95'
       }`}
     >
       <nav className="mx-auto flex max-w-8xl items-center justify-between px-6 py-4 lg:px-10">
@@ -61,9 +62,10 @@ export function Navbar() {
           </a>
         </div>
 
+        <ThemeToggle />
         <button
           onClick={() => setOpen(!open)}
-          className="flex h-10 w-10 items-center justify-center rounded-lg text-ink-900 md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-lg text-ink-900 md:hidden" aria-expanded={open}
           aria-label="Toggle menu"
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
